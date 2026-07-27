@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+}
+
+nav {
+  background-color: rgb(28, 17, 5);
+  position: sticky;
+
+  display: flex;
+  padding: 30px;
+  top: 0%;
+  z-index: 1;
+}
+ul {
+  list-style-type: none;
+  display: flex;
+  gap: 50px;
+  margin-left: 550px;
+  align-items: center;
+  font: 1em sans-serif;
+}
+a {
+  text-decoration: none;
+  color: bisque;
+  padding: 20px;
+}
+nav li :hover {
+  background-color: bisque;
+  color: rgb(15, 14, 14);
+  cursor: pointer;
+
+  transform: scale(1.06);
+  border-radius: 8px;
+}
+h1 {
+  color: bisque;
+}
+.home {
+  background-color: rgb(23, 20, 20);
+  margin: 100px;
+  
+}
+p {
+  color: bisque;
+  /* width: 350px; */
+  padding: 0px 50px 10px;
+  /* margin-bottom: 50px; */
+}
+.head {
+  padding: 20px 0px 0px 50px;
+}
+img {
+  width: 200px;
+  height: 250px;
+}
