@@ -1,0 +1,50 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+.zoom-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.zoom-wrapper img:hover {
+  transform: scale(1.2);
+   transition: transform 0.8s;
+}
+.para {
+  background-color: black;
+  border-radius: 20px;
+}
+.para :hover{
+transition: transform 0.8s;
+  transform:scale(1.1);
+  color: rgb(161, 92, 8);
+}
+img {
+  width: 490px;
+  border-radius: 20px;
+  height: 400px;
+  padding: 50px;
+}
+p {
+  color: wheat;
+  width: 500px;
+  padding: 30px;
+}
+button {
+  border-radius: 30px;
+  padding: 10px;
+  
+  
+  transition: transform 0.8s;
+}
+button:hover {
+  background-color: rgb(89, 88, 90);
+}
+.buttons {
+  
+  display: flex;
+  align-items: center;
+  height: 25vh;
+  justify-content: center;
+}

@@ -1,0 +1,31 @@
+* {
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+.fullcontent {
+  background-color: brown;
+  width: fit-content;
+  padding: 10px;
+  margin-left: 30%;
+}
+img {
+  width: 500px;
+  margin: 30px;
+}
+p {
+  width: 500px;
+  margin: 30px;
+
+}
+
+.button {
+  justify-content: center;
+
+  padding: 10px;
+  display: flex;
+}
+.fullcontent :hover {
+  transform: scale(1.1);
+  transition: transform 0.8s;
+}
